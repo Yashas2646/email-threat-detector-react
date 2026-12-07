@@ -23,7 +23,7 @@ const threatDatabase = {
     sampleText: "Subject: Action Required: Your Account Has Been Suspended\n\nDear User,\nWe detected an unauthorized login attempt on your account. Please click here to verify password and restore full access immediately: http://secure-login-portal.com\n\nSecurity Team"
   },
   INVOICE: { 
-    id: "INVOICE",
+    id: "INVOICE", 
     label: "Invoice Fraud", 
     icon: CreditCard, 
     keywords: ["unpaid invoice", "payment overdue", "change in bank info", "attached invoice", "po num"],
